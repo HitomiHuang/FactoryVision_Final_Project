@@ -1,9 +1,9 @@
 {
   "team_id": "Team05",
   "stage": 3,
-  "detector": null,
-  "pretrained_source": null,
-  "input_size": null,
+  "detector": "yolov8n",
+  "pretrained_source": "Ultralytics YOLOv8n COCO-pretrained weights (public release asset)",
+  "input_size": 320,
   "class_order": [
     "crazing",
     "inclusion",
@@ -12,8 +12,8 @@
     "rolled_in_scale",
     "scratches"
   ],
-  "confidence_threshold": null,
-  "nms_iou_threshold": null,
+  "confidence_threshold": 0.25,
+  "nms_iou_threshold": 0.7,
   "bbox_format": "xyxy_pixel",
   "seed": 42,
   "checkpoint_file": "stage3_model.pt"

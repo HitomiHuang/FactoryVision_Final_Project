@@ -1,0 +1,180 @@
+{
+  "exp": "D1",
+  "validation_count": 270,
+  "input_size": 320,
+  "checkpoint_file": "stage3_model.pt",
+  "class_order": [
+    "crazing",
+    "inclusion",
+    "patches",
+    "pitted_surface",
+    "rolled_in_scale",
+    "scratches"
+  ],
+  "bbox_format": "xyxy_pixel",
+  "conf_threshold": 0.25,
+  "nms_iou_threshold": 0.7,
+  "match_iou": 0.5,
+  "localization_min_iou": 0.1,
+  "threshold_sweep": [
+    {
+      "conf_threshold": 0.1,
+      "tp": 547,
+      "fp": 703,
+      "fn": 94,
+      "precision": 0.4376,
+      "recall": 0.8533541341653667
+    },
+    {
+      "conf_threshold": 0.25,
+      "tp": 487,
+      "fp": 282,
+      "fn": 154,
+      "precision": 0.6332899869960988,
+      "recall": 0.7597503900156006
+    },
+    {
+      "conf_threshold": 0.5,
+      "tp": 410,
+      "fp": 87,
+      "fn": 231,
+      "precision": 0.8249496981891348,
+      "recall": 0.6396255850234009
+    },
+    {
+      "conf_threshold": 0.75,
+      "tp": 257,
+      "fp": 8,
+      "fn": 384,
+      "precision": 0.969811320754717,
+      "recall": 0.40093603744149764
+    }
+  ],
+  "comparisons": [
+    {
+      "file": "vis/val_01.png",
+      "source": "VAL_0001.png"
+    },
+    {
+      "file": "vis/val_02.png",
+      "source": "VAL_0030.png"
+    },
+    {
+      "file": "vis/val_03.png",
+      "source": "VAL_0060.png"
+    },
+    {
+      "file": "vis/val_04.png",
+      "source": "VAL_0090.png"
+    },
+    {
+      "file": "vis/val_05.png",
+      "source": "VAL_0120.png"
+    },
+    {
+      "file": "vis/val_06.png",
+      "source": "VAL_0150.png"
+    },
+    {
+      "file": "vis/val_07.png",
+      "source": "VAL_0180.png"
+    },
+    {
+      "file": "vis/val_08.png",
+      "source": "VAL_0210.png"
+    },
+    {
+      "file": "vis/val_09.png",
+      "source": "VAL_0240.png"
+    },
+    {
+      "file": "vis/val_10.png",
+      "source": "VAL_0270.png"
+    }
+  ],
+  "failure_cases": [
+    {
+      "file": "failure/fail_01_FP.png",
+      "source": "VAL_0002.png",
+      "type": "FP",
+      "prediction": {
+        "label": "crazing",
+        "xyxy": [
+          0.0,
+          1.260080337524414,
+          93.17620849609375,
+          120.74507904052734
+        ],
+        "confidence": 0.5712074637413025
+      }
+    },
+    {
+      "file": "failure/fail_02_FN.png",
+      "source": "VAL_0001.png",
+      "type": "FN",
+      "ground_truth": {
+        "label": "crazing",
+        "xyxy": [
+          1.0000000000000009,
+          1.0000000000000009,
+          141.0,
+          50.0
+        ]
+      }
+    },
+    {
+      "file": "failure/fail_03_LOC.png",
+      "source": "VAL_0006.png",
+      "type": "LOC",
+      "ground_truth": {
+        "label": "crazing",
+        "xyxy": [
+          10.999999999999998,
+          15.000000000000002,
+          177.99999999999997,
+          85.0
+        ]
+      },
+      "prediction": {
+        "label": "crazing",
+        "xyxy": [
+          71.08051300048828,
+          0.04590034484863281,
+          197.7092742919922,
+          95.1155776977539
+        ],
+        "confidence": 0.2639560103416443
+      },
+      "iou": 0.46074094489864076
+    },
+    {
+      "file": "failure/fail_04_FP.png",
+      "source": "VAL_0004.png",
+      "type": "FP",
+      "prediction": {
+        "label": "crazing",
+        "xyxy": [
+          55.14554977416992,
+          0.10154247283935547,
+          197.1896209716797,
+          52.79430389404297
+        ],
+        "confidence": 0.34877005219459534
+      }
+    },
+    {
+      "file": "failure/fail_05_FN.png",
+      "source": "VAL_0003.png",
+      "type": "FN",
+      "ground_truth": {
+        "label": "crazing",
+        "xyxy": [
+          92.0,
+          4.999999999999993,
+          135.0,
+          116.00000000000001
+        ]
+      }
+    }
+  ]
+}

@@ -1,3 +1,9 @@
+# Install torch/torchvision BEFORE this file (see README step 1):
+#   pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cpu
+#
+# Verified environments (pip check passed in both):
+#   Training env:    torch==2.7.1+cu118,  torchvision==0.22.1+cu118,  Python 3.12.2 (WSL2)
+#   Re-verify env:   torch==2.15.0+cpu,   torchvision==0.29.2+cpu,    Python 3.13.12 (Windows Server)
 torch==2.7.1
 torchvision==0.22.1
 numpy==2.2.6

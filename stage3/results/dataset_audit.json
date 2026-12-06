@@ -1,0 +1,43 @@
+{
+  "audit_date": "2026-12-06",
+  "finding": "Pixel-identical image pair in official FactoryVision Public Dataset (not caused by team processing)",
+  "train_image": "detection/train/images/TRN_0504.png",
+  "val_image": "detection/validation/images/VAL_0101.png",
+  "sha256": "7fcda1f08e9dd14693551fe2dca3a4565ecef38f1d5d106c227a99a92293de1e",
+  "sha256_match": true,
+  "train_size_bytes": 46717,
+  "val_size_bytes": 46717,
+  "train_label_yolo": [
+    "2 0.26250000 0.23250000 0.23500000 0.45500000",
+    "2 0.72500000 0.13500000 0.29000000 0.26000000",
+    "2 0.75750000 0.69500000 0.21500000 0.61000000"
+  ],
+  "val_label_yolo": [
+    "2 0.26250000 0.23250000 0.25500000 0.45500000",
+    "2 0.72000000 0.15000000 0.31000000 0.29000000",
+    "2 0.76250000 0.69750000 0.23500000 0.60500000"
+  ],
+  "label_match": false,
+  "label_note": "Images are pixel-identical but YOLO bounding-box annotations differ slightly (rounding differences in official data). Class index 2 = patches.",
+  "per_class_train": {
+    "crazing":         {"images": 210, "boxes": 487},
+    "inclusion":       {"images": 269, "boxes": 716},
+    "patches":         {"images": 240, "boxes": 598},
+    "pitted_surface":  {"images": 211, "boxes": 299},
+    "rolled_in_scale": {"images": 210, "boxes": 435},
+    "scratches":       {"images": 210, "boxes": 389},
+    "total":           {"images": 1260, "boxes": 2924}
+  },
+  "per_class_val": {
+    "crazing":         {"images": 45, "boxes": 102},
+    "inclusion":       {"images": 54, "boxes": 149},
+    "patches":         {"images": 52, "boxes": 152},
+    "pitted_surface":  {"images": 45, "boxes":  66},
+    "rolled_in_scale": {"images": 45, "boxes":  93},
+    "scratches":       {"images": 45, "boxes":  79},
+    "total":           {"images": 270, "boxes": 641}
+  },
+  "class_distribution_note": "Training image counts per class are roughly equal (210-269 images each). Crazing has 210 training images, similar to rolled_in_scale and scratches. Its low Recall is not explained by sample count imbalance; more likely causes are small GT box sizes and visual difficulty.",
+  "sensitivity_note": "The duplicate pair makes up 1 of 270 val images (0.37%). Official split preserved as required.",
+  "action_taken": "None. Official split preserved. Finding disclosed in report (methods section) and README."
+}
