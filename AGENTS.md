@@ -14,7 +14,7 @@
 | `common/` | 黃怡禎（D） | 共用程式正本 + `templates/` |
 | `stage1/` | 葉文賢（A） | `TeamXX_Stage1.zip` |
 | `stage2/` | 李安爵（B） | `TeamXX_Stage2.zip` |
-| `stage3/` | 謝允柔（C） | `TeamXX_Stage3.zip` |
+| `stage3/` | 邱允柔（C） | `TeamXX_Stage3.zip` |
 | `final_report/` | 黃怡禎（D） | `TeamXX_Final_Report.pdf` |
 
 - 💡 **只改使用者負責的資料夾。** 不確定使用者是誰、負責哪個 Stage，先問。
